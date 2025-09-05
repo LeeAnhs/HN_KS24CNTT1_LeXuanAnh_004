@@ -1,0 +1,54 @@
+.book-table {
+  width: 100%;
+  margin-top: 24px;
+  background: #fff;
+  border-radius: 8px;
+  border-collapse: collapse;
+  box-shadow: 0 2px 8px #0001;
+}
+
+.book-table th,
+.book-table td {
+  padding: 12px;
+  border-bottom: 1px solid #f0f0f0;
+  text-align: left;
+}
+
+.book-table thead tr {
+  background: #f5f6fa;
+}
+
+.actions-col {
+  text-align: right;
+  width: 160px;
+}
+
+.actions-cell {
+  text-align: right;
+}
+
+.action-btn {
+  border: none;
+  background: none;
+  margin-left: 8px;
+  font-size: 20px;
+  cursor: pointer;
+  outline: none;
+}
+
+.action-btn:disabled {
+  color: #888;
+  cursor: not-allowed;
+}
+
+.edit-btn {
+  color: #888;
+}
+
+.delete-btn {
+  color: red;
+}
+
+.icon {
+  font-size: 20px;
+}

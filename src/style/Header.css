@@ -1,0 +1,26 @@
+.header {
+  background: #181A20;
+  color: #fff;
+  padding: 24px 0;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 20px;
+}
+
+.header-title {
+  font-size: 28px;
+  font-weight: 600;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.header-icon {
+  margin-right: 12px;
+}
+
+.header-desc {
+  margin-top: 8px;
+  font-size: 15px;
+  opacity: 0.8;
+}

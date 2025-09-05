@@ -1,0 +1,23 @@
+.add-book-form {
+  display: flex;
+  margin-bottom: 18px;
+}
+
+.book-input {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: 1px solid #d3d3d3;
+  font-size: 15px;
+  margin-right: 12px;
+}
+
+.add-btn {
+  background: #1677ff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0 18px;
+  font-size: 15px;
+  cursor: pointer;
+}
